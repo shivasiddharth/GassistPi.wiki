@@ -10,3 +10,5 @@
 1. [Parcel Tracking and RSS Feed readouts](https://github.com/shivasiddharth/GassistPi/wiki/Customizations:-Parcel-Tracking,-RSS-Feeds)
 
 [GPIOs Used](https://github.com/shivasiddharth/GassistPi/wiki/List-of-GPIOs-Used)
+
+[Customization Command Syntaxes](https://github.com/shivasiddharth/GassistPi/wiki/Customization-Command-Syntaxes)
