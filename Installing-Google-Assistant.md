@@ -36,3 +36,6 @@ Refer to this [doc](https://developers.google.com/assistant/sdk/develop/python/c
 `googlesamples-assistant-pushtotalk `  
 
 **After verifying the working of assistant, close and exit the terminal**  
+
+
+***
