@@ -1,5 +1,10 @@
-## Indicators for Google Assistant's listening and speaking activity  
+## Indicators for Google Assistant's listening and speaking activity and Neopixel as an indicator  
 Connect LEDs with colours of your choice to GPIO05 for Listening and GPIO06 for Speaking Events.
+
+For Neopixel as activity indicator:  
+1. Change the Pin numbers in the given sketch according to your board and upload it.  
+
+2. Follow the circuit diagram given.  
 
 ## Pushbutton to stop music, radio and RSS feed playback  
 Connect a pushbutton between GPIO23 and Ground. Using this pushbutton, now you can stop the music or radio playback.   
@@ -12,6 +17,8 @@ It has been intentionally included to prevent control actions due to false posit
 If you wish to change the keyword, you can replace the **'motor'** in the action.py script with your desired keyword for the motor.
 
 For ease of use, GPIO numbers have been assigned variable names of day to day use like, 'kitchen lights', 'bathroom lights' and 'bedroom lights'. Please refer to the GPIO allocation table given here, or the actions.py file for noting the pins used.
+
+***
 
 ### Command syntaxes for Shutdown by Voice, GPIO Control and Servo Motor Control:   
 For safe shutdown of the pi, command is: **trigger shutdown**  
