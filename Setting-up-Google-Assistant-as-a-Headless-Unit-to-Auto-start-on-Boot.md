@@ -9,7 +9,7 @@
 3. **Enable the services using:**   
 `sudo systemctl enable gassistpi-ok-google.service`  
 `sudo systemctl enable snowboy.service`  
-**To stop music playback using a pushbutton connected to GPIO 23 enable stopbutton.service**
+**To stop music playback using a pushbutton connected to GPIO 23 enable stopbutton.service**  
 `sudo systemctl enable stopbutton.service`  
   
 > Pi3 and Armv7 users, if you need custom wakeword functionality, then start both the services, else start just the "gassistpi-ok-ggogle.service" - Pi Zero, Pi A and Pi 1 B+ users, start snowboy.service alone.    
