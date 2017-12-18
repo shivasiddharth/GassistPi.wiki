@@ -1,5 +1,5 @@
 [Home](https://github.com/shivasiddharth/GassistPi/wiki)  
-[Getting started](https://github.com/shivasiddharth/GassistPi/wiki/Getting-started)
+[Read This Before Starting](https://github.com/shivasiddharth/GassistPi/wiki/Getting-started)
 * [Preparing for Google Assistant Installation](https://github.com/shivasiddharth/GassistPi/wiki/Preparing-for-Google-Assistant-Installation)
 * [Installing Google Assistant](https://github.com/shivasiddharth/GassistPi/wiki/Installing-Google-Assistant)
 * [Setting up Assistant as a Headless unit](https://github.com/shivasiddharth/GassistPi/wiki/Setting-up-Google-Assistant-as-a-Headless-Unit-to-Auto-start-on-Boot)   
