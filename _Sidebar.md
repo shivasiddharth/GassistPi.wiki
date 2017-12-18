@@ -8,3 +8,5 @@
 1. [Control Pi GPIOs, Control of Servo connected to Pi, Indicator LEDs, and Stopbutton](https://github.com/shivasiddharth/GassistPi/wiki/Customizations:-Indicator-LEDs,-Stop-Button,-Voice-over-shutdown,-Voice-over-GPIO-and-servo-motor-control)
 1. [Internet Radio Streaming, Music Streaming from YouTube and Voice over control of NodeMCU](https://github.com/shivasiddharth/GassistPi/wiki/Customizations:-Internet-Radio-Streaming,-Music-Streaming-from-YouTube-and--Voice-over-NodeMCU-control)
 1. [Parcel Tracking and RSS Feed readouts](https://github.com/shivasiddharth/GassistPi/wiki/Customizations:-Parcel-Tracking,-RSS-Feeds)
+
+[GPIOs Used](https://github.com/shivasiddharth/GassistPi/wiki/List-of-GPIOs-Used)
