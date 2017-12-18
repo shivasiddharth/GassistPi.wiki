@@ -6,11 +6,12 @@ GassistPi or **G**oogle **Assist**ant on **Pi** is [Google Assistant SDK](https:
 1. Control Pi GPIOs without [IFTTT](https://ifttt.com), API.AI (Now [Dialogflow](https://dialogflow.com)), Actions SDK.
 2. Control of NodeMCU without IFTTT and MQTT.
 3. Control servo motor/motors connected to Pi GPIO.
-4. Stream internet radio stations.
-5. Shutdown Pi using voice command.
-6. Stream audio from YouTube videos.
-7. Track parcels using [Aftership API](https://www.aftership.com)
-8. Read out RSS feeds.
-9. Control Kodi.
+4. Trigger Google Assistant using custom wakewords/hotwords.
+5. Stream internet radio stations.
+6. Shutdown Pi using voice command.
+7. Stream audio from YouTube videos.
+8. Track parcels using [Aftership API](https://www.aftership.com)
+9. Read out RSS feeds.
+10. Control Kodi.
 
 Click here to get started.
