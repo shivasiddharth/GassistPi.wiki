@@ -20,7 +20,7 @@ The default **keyword for servo motor is 'motor'**. For example, the command **t
 
 For control of GPIOs, **keyword is the variable name assigned to the GPIO** and additional words on and off are needed to raise the pin high or low respectively. For example, the command **trigger bathroom lights on** will raise the corresponding GPIO high and the command **trigger bathroom lights off** will raise the corresponding GPIO low.  
 
-
+***
 
 > THE ACTIONS SCRIPT OF THIS PROJECT IS DIFFERENT FROM AIY KIT's SCRIPT, COPY PASTING THE COMMANDS FROM AIY's ACTION SCRIPT WILL NOT WORK HERE. FOR A BETTER UNDERSTANDING OF THE ACTIONS FILE, FOLLOW THE FOLLOWING YOUTUBE VIDEO.
 
