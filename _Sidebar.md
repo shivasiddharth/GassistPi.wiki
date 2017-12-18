@@ -1,5 +1,5 @@
 [Home](https://github.com/shivasiddharth/GassistPi/wiki)  
-* [Getting started](https://github.com/shivasiddharth/GassistPi/wiki/Getting-started)
+[Getting started](https://github.com/shivasiddharth/GassistPi/wiki/Getting-started)
 * [Preparing for Google Assistant Installation](https://github.com/shivasiddharth/GassistPi/wiki/Preparing-for-Google-Assistant-Installation)
 * [Installing Google Assistant](https://github.com/shivasiddharth/GassistPi/wiki/Installing-Google-Assistant)
 * [Setting up Assistant as a Headless unit](https://github.com/shivasiddharth/GassistPi/wiki/Setting-up-Google-Assistant-as-a-Headless-Unit-to-Auto-start-on-Boot) 
@@ -9,6 +9,5 @@
 1. [Internet Radio Streaming, Music Streaming from YouTube and Voice over control of NodeMCU](https://github.com/shivasiddharth/GassistPi/wiki/Customizations:-Internet-Radio-Streaming,-Music-Streaming-from-YouTube-and--Voice-over-NodeMCU-control)
 1. [Parcel Tracking and RSS Feed readouts](https://github.com/shivasiddharth/GassistPi/wiki/Customizations:-Parcel-Tracking,-RSS-Feeds)
 
-[GPIOs Used](https://github.com/shivasiddharth/GassistPi/wiki/List-of-GPIOs-Used)
-
+[GPIOs Used](https://github.com/shivasiddharth/GassistPi/wiki/List-of-GPIOs-Used)  
 [Customization Command Syntaxes](https://github.com/shivasiddharth/GassistPi/wiki/Customization-Command-Syntaxes)
