@@ -3,22 +3,22 @@
 `git clone https://github.com/shivasiddharth/GassistPi`
 ***
 ### INSTALL AUDIO CONFIG FILES  
-**Update OS and Kernel using:**      
+1. **Update OS and Kernel using:**      
 `sudo apt-get update`  
 `sudo apt-get install raspberrypi-kernel`
   
-**Restart Pi**  
-***
-**Choose the audio configuration according to your setup.**   
+1. **Restart Pi**  
+
+1. **Choose the audio configuration according to your setup.**   
 **The speaker-test command is used to initialize alsa, so please do not skip that.**
 **AIY-HAT and CUSTOM-HAT users, please reboot the Pi at places mentioned, else it will lead to audio and taskbar issues.**
-***
-**USB DAC or USB Sound CARD users:**   
+
+ 3.1. **USB DAC or USB Sound CARD users:**   
 `sudo chmod +x /home/pi/GassistPi/audio-drivers/USB-DAC/scripts/install-usb-dac.sh`  
 `sudo /home/pi/GassistPi/audio-drivers/USB-DAC/scripts/install-usb-dac.sh`  
 `speaker-test`  
 
-**AIY-HAT users:**  
+ 3.2. **AIY-HAT users:**  
 `sudo chmod +x /home/pi/GassistPi/audio-drivers/AIY-HAT/scripts/configure-driver.sh`  
 `sudo /home/pi/GassistPi/audio-drivers/AIY-HAT/scripts/configure-driver.sh`  
 `sudo reboot`  
@@ -26,17 +26,17 @@
 `sudo /home/pi/GassistPi/audio-drivers/AIY-HAT/scripts/install-alsa-config.sh`  
 `speaker-test`  
 
-**USB MIC AND HDMI users:**    
+ 3.3. **USB MIC AND HDMI users:**    
 `sudo chmod +x /home/pi/GassistPi/audio-drivers/USB-MIC-HDMI/scripts/install-usb-mic-hdmi.sh`  
 `sudo /home/pi/GassistPi/audio-drivers/USB-MIC-HDMI/scripts/install-usb-mic-hdmi.sh`  
 `speaker-test`  
 
-**USB MIC AND AUDIO JACK users:**  
+ 3.4. **USB MIC AND AUDIO JACK users:**  
 `sudo chmod +x /home/pi/GassistPi/audio-drivers/USB-MIC-JACK/scripts/usb-mic-onboard-jack.sh`  
 `sudo /home/pi/GassistPi/audio-drivers/USB-MIC-JACK/scripts/usb-mic-onboard-jack.sh`  
 `speaker-test`   
 
-**CUSTOM VOICE HAT users:**  
+3.5. **CUSTOM VOICE HAT users:**  
 `sudo chmod +x /home/pi/GassistPi/audio-drivers/CUSTOM-VOICE-HAT/scripts/install-i2s.sh`  
 `sudo /home/pi/GassistPi/audio-drivers/CUSTOM-VOICE-HAT/scripts/install-i2s.sh`  
 `sudo reboot`  
@@ -50,9 +50,9 @@
 
 **Those using any other DACs or HATs install the cards as per the manufacturer's guide and then you can try using the USB-DAC config file after changing the hardware ids.**  
 
-**Restart Pi**  
+4. **Restart Pi**  
 
-**Check the speaker using the following command:**  
+5. **Check the speaker using the following command:**  
 
 `speaker-test -t wav`    
 
