@@ -8,16 +8,16 @@ Refer to this [doc](https://developers.google.com/assistant/sdk/develop/python/c
 
 1. **Rename it to assistant, that is, assistant.json**  
 
-_**Use the one-line installer for installing Google Assistant and Snowboy dependencies**_  
-_**Pi3 and Armv7 users use the "gassist-installer-pi3.sh" installer and Pi Zero, Pi A and Pi 1 B+ users use the "gassist-installer-pi-zero.sh" installer. Snowboy installer is common for both**_  
+> Use the one-line installer for installing Google Assistant and Snowboy dependencies  
+> Pi3 and Armv7 users use the "gassist-installer-pi3.sh" installer and Pi Zero, Pi A and Pi 1 B+ users use the "gassist-installer-pi-zero.sh" installer. Snowboy installer is common for both  
 
 5. **Make the installers Executable using:**  
-`sudo chmod +x /home/pi/GassistPi/scripts/gassist-installer-pi3.sh`
-`sudo chmod +x /home/pi/GassistPi/scripts/gassist-installer-pi-zero.sh`
+`sudo chmod +x /home/pi/GassistPi/scripts/gassist-installer-pi3.sh`  
+`sudo chmod +x /home/pi/GassistPi/scripts/gassist-installer-pi-zero.sh`  
 `sudo chmod +x /home/pi/GassistPi/scripts/snowboy-deps-installer.sh`  
 
-_**Pi3 and Armv7 users use the "gassist-installer-pi3.sh" installer and Pi Zero, Pi A and Pi 1 B+ users use the "gassist-installer-pi-zero.sh" installer. Snowboy installer is common for both**_  
-_**Don't be in a hurry and Don't run them parallely, Run them one after the other**_  
+> Pi3 and Armv7 users use the "gassist-installer-pi3.sh" installer and Pi Zero, Pi A and Pi 1 B+ users use the "gassist-installer-pi-zero.sh" installer. Snowboy installer is common for both
+> Don't be in a hurry and Don't run them parallely, Run them one after the other  
 
 6. **Execute the installers using:**  
 `sudo  /home/pi/GassistPi/scripts/snowboy-deps-installer.sh`  
