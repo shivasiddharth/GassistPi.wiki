@@ -7,3 +7,6 @@ So, existing Python3 GassistPi users, can update the project using the script gi
 **CLI or Raspbian Lite does not support all features and Custom wakeword does not work with Google's AIY image. So please use the Standard Raspbian Desktop image- Link https://www.raspberrypi.org/downloads/raspbian/**
 
 ***
+1. [Preparing for Google Assistant Installation](https://github.com/shivasiddharth/GassistPi/wiki/Preparing-for-Google-Assistant-Installation)  
+1. [Installing Google Assistant](https://github.com/shivasiddharth/GassistPi/wiki/Installing-Google-Assistant)    
+1. [Setting up Assistant as a Headless Unit](https://github.com/shivasiddharth/GassistPi/wiki/Setting-up-Google-Assistant-as-a-Headless-Unit-to-Auto-start-on-Boot)   
