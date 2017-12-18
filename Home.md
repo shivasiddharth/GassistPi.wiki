@@ -19,4 +19,4 @@ GassistPi or **G**oogle **Assist**ant on **Pi** is [Google Assistant SDK](https:
 9. Read out RSS feeds.
 10. Control Kodi.
 
-Click here to get started.
+Click [here](https://github.com/shivasiddharth/GassistPi/wiki/Getting-started) to get started.
