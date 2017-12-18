@@ -30,10 +30,8 @@ _**Don't be in a hurry and Don't run them parallely, Run them one after the othe
 
 9. **Move into the environment and test the google assistant according to your board**  
 `source env/bin/activate `   
-
 **Pi 2B and Pi 3B users, run the following:**   
 `google-assistant-demo`  
-
 **Pi Zero, Pi A and Pi 1 B+ users, run the following:**  
 `googlesamples-assistant-pushtotalk `  
 
