@@ -52,3 +52,5 @@
 `speaker-test -t wav`    
 
 ***
+
+[<<<<<<[Previous Page]](https://github.com/shivasiddharth/GassistPi/wiki/Getting-started)     [[Next Page]>>>>>>](https://github.com/shivasiddharth/GassistPi/wiki/Setting-up-Google-Assistant-as-a-Headless-Unit-to-Auto-start-on-Boot)
